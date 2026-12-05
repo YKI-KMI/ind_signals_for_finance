@@ -1,0 +1,21 @@
+[project]
+name = "idp"
+version = "0.1.0"
+description = "T+1 Indian equity + company registry lakehouse (Polars/Arrow/Parquet/DuckDB)"
+requires-python = ">=3.10"
+dependencies = [
+    "duckdb>=1.1",
+    "polars>=1.8",
+    "pyarrow>=17",
+    "numpy>=1.26",
+]
+
+[project.scripts]
+idp = "idp.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["idp*"]
