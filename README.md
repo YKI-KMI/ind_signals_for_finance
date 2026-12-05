@@ -1,4 +1,4 @@
-# idp — T+1 Indian equity & listed-company pipeline
+# isff — T+1 Indian equity & listed-company pipeline
 
 A single-node, high-throughput lakehouse for NSE / BSE / MSEI cash-market data with
 a hard **T+1** settlement gate. Runs on the fixtures in this repo with no external
